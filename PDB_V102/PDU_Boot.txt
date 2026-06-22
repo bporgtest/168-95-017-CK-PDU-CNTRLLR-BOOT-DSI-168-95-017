@@ -1,0 +1,75 @@
+PDU_BOOT.TXT
+
+This file records recent changes to the PDU BOOT rom program
+
+Updated:  5/06/2005
+
+Notes on Future Versions
+------------------------
+1)  Add external FLASH loader
+
+
+Version 1.02 - 7/15/2005
+------------------------
+PDU_BOOT_Loader, 1.02 - 7/15/05 (10:24:56 Jul 15 2005)
+Boot Cksum: C15Bh  OK
+Load file:  PDB_102.HEX
+
+1)  Setup for PPDU Board 
+
+This version is setup to run on the Proto PDU Board
+(168-96-055 Rev B), which is a derivation of the
+HUB (052) version.
+
+All code was ported from Hub Boot HBB V1.03, then 
+modified for PDU use, mostly removing the Pendant Comm
+mode which is unique to the hub and removing UART1
+routines.
+
+
+2)  INFO Page Menu
+
+Commands were added to support limited INFO page operations,
+including:
+
+
+
+Version 1.01 - 5/06/2005
+------------------------
+PDU_BOOT_Loader, 1.01 - 5/06/05 (13:18:34 May  6 2005)
+Boot Cksum: DDAEh
+
+This version is setup to run on Zilog Demo Board.
+
+Changes:
+1)  Modified for ZDS V4.9.1
+
+Set project include and lib paths to 4.9.1 directories.
+Restored Target Config chip selects.
+
+
+2)  Show progress dots ... during Erase
+
+The Erase command now prints a '.' every 16 blocks to 
+show progress.
+
+3)  Slowed LED Flash
+
+The LED modes are now a little more pronounced:
+   CKSUM Bad:  ON 10msec/OFF 240msec   1/4 second total
+   CKSUM OK:   ON 10msec/OFF 990msec   1 second total
+
+The ON time is now shorter.
+
+
+
+Version 1.00 - 4/15/2005
+------------------------
+PDU_BOOT_Loader, 1.00 - 4/15/05 (12:28:21 Apr 15 2005)
+Boot Cksum: C582h  OK
+
+Orignal Version.
+This version is setup to run on Zilog Demo Board.
+
+
+//
